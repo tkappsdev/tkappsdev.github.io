@@ -136,6 +136,9 @@
     <h2>Notifications</h2>
     <p>Nudge uses local notifications to alert you when a block ends and to send an optional daily morning reminder. They are scheduled entirely on your device. No push notification servers are involved.</p>
 
+    <h2>Screen Time (optional distraction tracking)</h2>
+    <p>If you turn on Distraction Tracking, Nudge uses Apple's Screen Time framework to count how many minutes you spend in apps you choose while a session runs. Apple keeps your app choices private: Nudge receives only opaque tokens and a minute count, never the names of the apps you picked or what you do in them. The minute counts are saved with your session history on your device and are never sent to us. You can turn this off anytime in Settings, or revoke access in iOS Settings &rarr; Screen Time.</p>
+
     <h2>Third-Party Services</h2>
     <table>
       <thead>
@@ -150,6 +153,11 @@
           <td>Apple StoreKit</td>
           <td>Optional tips (in-app purchase)</td>
           <td>Handled entirely by Apple</td>
+        </tr>
+        <tr>
+          <td>Apple Screen Time</td>
+          <td>Optional distraction tracking</td>
+          <td>Stays on your device; Nudge sees minute counts only</td>
         </tr>
       </tbody>
     </table>
